@@ -1,0 +1,84 @@
+services:
+  - type: web
+    name: pwc26-armansivri-account-0726
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node account-server.js
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: "http://127.0.0.1:3210,http://localhost:3210,https://pwc26-armansivri-eu-0726.onrender.com"
+      - key: GAME_EU_URL
+        value: https://pwc26-armansivri-eu-0726.onrender.com
+      - key: GAME_ASIA_URL
+        value: https://pwc26-armansivri-asia-0726.onrender.com
+      - key: GAME_AMERICA_URL
+        value: https://pwc26-armansivri-us-0726.onrender.com
+      - key: SESSION_DAYS
+        value: "30"
+      - key: INVITE_MINUTES
+        value: "8"
+
+  - type: web
+    name: pwc26-armansivri-eu-0726
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: REGION_ID
+        value: eu
+      - key: REGION_LABEL
+        value: Avrupa - Frankfurt
+      - key: ALLOWED_ORIGINS
+        value: "http://127.0.0.1:3210,http://localhost:3210,https://pwc26-armansivri-eu-0726.onrender.com"
+
+  - type: web
+    name: pwc26-armansivri-asia-0726
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: REGION_ID
+        value: asia
+      - key: REGION_LABEL
+        value: Asya - Singapur
+      - key: ALLOWED_ORIGINS
+        value: "http://127.0.0.1:3210,http://localhost:3210,https://pwc26-armansivri-eu-0726.onrender.com"
+
+  - type: web
+    name: pwc26-armansivri-us-0726
+    runtime: node
+    region: virginia
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: REGION_ID
+        value: america
+      - key: REGION_LABEL
+        value: Amerika - Virginia
+      - key: ALLOWED_ORIGINS
+        value: "http://127.0.0.1:3210,http://localhost:3210,https://pwc26-armansivri-eu-0726.onrender.com"

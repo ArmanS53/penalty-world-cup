@@ -1,0 +1,89 @@
+PENALTY WORLD CUP 2026 — RENDER 3 BÖLGE + KULLANICI VERİTABANI
+
+Bu pakette şu Render kaynakları oluşturulur:
+
+1. Kullanıcı veritabanı
+   pwc26-armansivri-users-db-0726
+
+2. Hesap ve arkadaş API'si — Frankfurt
+   https://pwc26-armansivri-account-0726.onrender.com
+
+3. Avrupa oyun sunucusu — Frankfurt
+   https://pwc26-armansivri-eu-0726.onrender.com
+
+4. Asya oyun sunucusu — Singapur
+   https://pwc26-armansivri-asia-0726.onrender.com
+
+5. Amerika oyun sunucusu — Virginia
+   https://pwc26-armansivri-us-0726.onrender.com
+
+VERİTABANI TABLOLARI
+
+users:
+- kullanıcı adı
+- kullanıcı adının benzersiz küçük harf anahtarı
+- cihaz oturum anahtarı hash'i
+- oluşturulma ve son görülme tarihi
+
+relationships:
+- arkadaşlık istekleri
+- kabul edilmiş arkadaşlıklar
+
+match_invites:
+- arkadaşlar arası maç davetleri
+- sunucu bölgesi
+- arka planda oluşturulan oda kodu
+- davetin son kullanma tarihi
+
+FETCH FAILED NEDENİ
+
+Uygulama public/app-config.js içindeki accountServer adresine istek gönderir.
+Hesap servisi Render'da Live değilse, farklı isimle oluştuysa veya ücretsiz servis
+henüz uyanmadıysa kullanıcı kaydı yapılamaz.
+
+KURULUM
+
+1. Bu klasörün İÇİNDEKİ dosyaları GitHub repository köküne yükle.
+2. GitHub ana sayfasında render.yaml, package.json ve server.js doğrudan görünmeli.
+3. Render Dashboard > New > Blueprint.
+4. Repository'yi seç.
+5. Blueprint Path: render.yaml
+6. Deploy Blueprint.
+7. Veritabanının Available, dört web servisinin Live olmasını bekle.
+8. Önce hesap sağlık adresini aç:
+   https://pwc26-armansivri-account-0726.onrender.com/health
+9. Sonra üç oyun sağlık adresini aç:
+   https://pwc26-armansivri-eu-0726.onrender.com/health
+   https://pwc26-armansivri-asia-0726.onrender.com/health
+   https://pwc26-armansivri-us-0726.onrender.com/health
+10. Hesap health yanıtında ok:true ve database:true görmelisin.
+
+RENDER FARKLI URL VERİRSE
+
+Yalnızca public/app-config.js dosyasını aç ve gerçek Render adreslerini yaz.
+Aynı adresleri render.yaml içindeki GAME_*_URL ve ALLOWED_ORIGINS alanlarında da güncelle.
+Commit yaptıktan sonra Blueprint'i Sync et.
+
+MAC UYGULAMASI
+
+Render servisleri çalıştıktan sonra BUILD_MAC_APP.command dosyasına çift tıkla.
+Yeni DMG'yi kur. Eski uygulama paketi eski sunucu adreslerini taşır.
+
+GITHUB'A YÜKLEME
+
+Yükle:
+- account-server.js
+- server.js
+- render.yaml
+- package.json
+- public/
+- database/
+- main.js
+- preload.js
+- assets/
+
+Yükleme:
+- node_modules/
+- dist/
+- *.dmg
+- *.app

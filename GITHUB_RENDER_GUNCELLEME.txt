@@ -1,0 +1,20 @@
+MEVCUT RENDER PROJESİNİ BİRLEŞİK SÜRÜME GÜNCELLEME
+
+1. ZIP'i çıkarın.
+2. Penalty_World_Cup_2026_Combined klasörünün içindeki dosyaları açın.
+3. GitHub'daki mevcut penalty-world-cup-online repository'nize gidin.
+4. Repository'deki dosyaları bu klasördeki yeni dosyalarla değiştirin.
+5. public klasöründe iki dosya olduğundan emin olun:
+   public/index.html
+   public/online.html
+6. Commit changes yapın.
+7. Render otomatik deploy başlatacaktır.
+8. Başlamazsa:
+   Manual Deploy > Deploy latest commit
+9. Deploy Live olduğunda ana Render adresini açın.
+
+ANA ADRES
+https://SIZIN-SERVIS.onrender.com
+
+ONLINE SAYFA
+https://SIZIN-SERVIS.onrender.com/online.html

@@ -1,0 +1,31 @@
+GITHUB'A YÜKLENECEK DOSYALAR
+
+Bu klasör yalnızca kaynak kodlarını içerir.
+
+GitHub'a yüklenmemesi gerekenler:
+- node_modules/
+- dist/
+- .dmg
+- .app
+- .exe
+- build/
+- release/
+
+GitHub'a yüklenmesi gereken ana dosyalar:
+- package.json
+- main.js
+- preload.js
+- server.js
+- public/
+- assets/
+- render.yaml
+- Dockerfile
+- README_DESKTOP_TR.txt
+
+ÖNEMLİ:
+GitHub'a bu klasörün içindeki kaynak dosyaları yükleyin.
+npm install çalıştırdıktan sonra oluşan node_modules klasörünü yüklemeyin.
+npm run dist:mac çalıştırdıktan sonra oluşan dist klasörünü yüklemeyin.
+
+DMG dosyasını paylaşmak istiyorsanız GitHub repository dosyalarına değil,
+GitHub Releases bölümüne ayrı kurulum dosyası olarak yükleyin.

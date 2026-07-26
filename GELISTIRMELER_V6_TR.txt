@@ -1,0 +1,11 @@
+PENALTY WORLD CUP 2026 V6
+
+YENİ KONTROLLER
+- Space: yalnızca şut gücü
+- W: şut yüksekliğini artırır
+- S: şut yüksekliğini azaltır
+- Sol/Sağ ok: falso
+- A/D veya fare: nişan
+
+Telefon için yükseklik ve falso düğmeleri eklenmiştir.
+Online sunucu güç ve yüksekliği ayrı ayrı hesaplar. Güç topun hızını, yükseklik topun hedef yüksekliğini belirler.

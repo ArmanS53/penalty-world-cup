@@ -1,0 +1,22 @@
+PENALTY WORLD CUP 2026 V6 — TEST RAPORU
+
+Kontrol düzeni:
+- Space yalnızca şut gücünü ayarlar.
+- W şut yüksekliğini artırır.
+- S şut yüksekliğini azaltır.
+- Sol/Sağ ok falsoyu ayarlar.
+- A/D veya fare nişanı ayarlar.
+
+Başarıyla test edilenler:
+- JavaScript sözdizimi
+- Tek site bağlantı sistemi
+- Giriş ve kayıt butonları
+- Offline W/S yükseklik kontrolleri
+- Online W/S yükseklik kontrolleri
+- Mobil yükseklik düğmeleri
+- Falso kontrolleri
+- Şut mesajında güç ve yüksekliğin ayrı gönderilmesi
+- Sunucu tarafında bağımsız yükseklik hesabı
+- İki oyunculu WebSocket oda ve maç akışı
+- Hesap, arkadaşlık ve maç daveti akışı
+- 48 takımın yetenek değerleri

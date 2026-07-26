@@ -1,0 +1,58 @@
+PENALTY WORLD CUP 2026 V5 — FALSO VE TAKIM YETENEKLERİ
+
+YENİ KONTROLLER
+
+Şut atan oyuncu:
+- Fare: yatay nişan
+- A / D: yatay nişan
+- Sol ok: sola falso
+- Sağ ok: sağa falso
+- Aşağı ok: falsoyu sıfırla
+- Space: şut gücü ve yüksekliği
+- Telefon/tablet: ↶ ve ↷ düğmeleri
+
+TAKIM YETENEKLERİ
+
+Her takımda altı değer bulunur:
+- Genel
+- İsabet
+- Güç
+- Falso
+- Soğukkanlılık
+- Kaleci
+
+ETKİLER
+
+İsabet:
+Nişan sapmasını ve köşeye vururken dışarı atma riskini azaltır.
+
+Güç:
+Aynı güç göstergesinde topun daha hızlı çıkmasını sağlar.
+
+Falso:
+Oklarla verilen falsoyu daha kontrollü ve daha etkili uygular.
+
+Soğukkanlılık:
+Çok yüksek güçte ve zor köşe tercihlerinde hata riskini azaltır.
+
+Kaleci:
+Eldiven temas alanını küçük bir miktar artırır.
+
+ONLINE GÜVENLİK
+
+Online maçlarda takım ratingleri istemciden alınmaz.
+Sunucu, oyuncunun seçtiği takımı kontrol edip gerçek ratingi kendi verisinden uygular.
+Bu nedenle tarayıcıdan sahte güç değeri göndermek avantaj sağlamaz.
+
+VERİ TEMELİ
+
+20 Temmuz 2026 FIFA erkekler dünya sıralaması ve güncel takım formu temel alınmıştır.
+Ratingler oyun dengesi amacıyla düzenlenmiştir; resmi FIFA oyuncu ratingleri değildir.
+
+GITHUB VE RENDER
+
+1. Bu paketteki dosyaları repository köküne yükle.
+2. Commit yap.
+3. Render Blueprint üzerinde Manual Sync çalıştır.
+4. Dört web servisinin Live olmasını bekle.
+5. Ana siteyi Command + Shift + R ile sert yenile.

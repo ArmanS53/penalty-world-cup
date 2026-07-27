@@ -1,0 +1,15 @@
+PENALTY WORLD CUP 2026 V7 — OFFLINE ARAYÜZ DÜZELTMESİ
+
+Düzeltilen butonlar:
+- Ana menü Ayarlar
+- Ayarlar geri butonu
+- Turnuvayı Başlat
+- Turnuva merkezi Ayarlar
+- Turnuva merkezi Ana Menü
+- Yeni Turnuva
+
+Turnuvayı Başlat artık takım seçildikten sonra yeni turnuva durumunu oluşturur,
+grup fikstürünü hazırlar, kaydeder ve Turnuva Merkezi ekranını açar.
+
+Ayarlar ekranı ana menüden açılmışsa ana menüye, turnuva merkezinden açılmışsa
+turnuva merkezine geri döner.

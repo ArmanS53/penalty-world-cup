@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#071b32" />
+  <title>Penalty World Cup 2026 Online</title>
+  <style>
+    :root{
+      --bg:#04101f;--bg2:#0a2e52;--panel:rgba(7,24,45,.94);--panel2:rgba(255,255,255,.075);
+      --line:rgba(255,255,255,.16);--text:#f4f8ff;--muted:#adc0d6;--gold:#ffd35b;
+      --cyan:#58d7ff;--green:#5de293;--red:#ff6978;--shadow:0 24px 70px rgba(0,0,0,.36)
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;min-height:100%;background:radial-gradient(circle at 50% -15%,rgba(35,153,255,.27),transparent 43%),linear-gradient(180deg,var(--bg2),var(--bg) 62%);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    body{min-height:100vh;min-height:100dvh;padding:max(10px,env(safe-area-inset-top)) 10px max(15px,env(safe-area-inset-bottom));user-select:none;-webkit-user-select:none}
+    button,input,select{font:inherit}button{cursor:pointer}.hidden{display:none!important}
+    .app{width:min(1050px,100%);margin:0 auto}.screen{min-height:calc(100vh - 25px);min-height:calc(100dvh - 25px)}
+    .glass{background:var(--panel);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);backdrop-filter:blur(14px)}
+    .btn{min-height:46px;border:1px solid var(--line);border-radius:14px;padding:0 17px;background:var(--panel2);color:var(--text);font-weight:800;transition:.15s ease}
+    .btn:hover{background:rgba(255,255,255,.13);transform:translateY(-1px)}.btn:active{transform:scale(.98)}
+    .btn.primary{background:var(--gold);color:#241b00;border-color:transparent}.btn.cyan{background:var(--cyan);color:#031420;border-color:transparent}.btn.danger{color:#ffd9de;border-color:rgba(255,105,120,.38);background:rgba(255,105,120,.12)}.btn:disabled{opacity:.46;cursor:not-allowed;transform:none}
+    .big{min-height:56px;font-size:17px}.block{width:100%}.small{font-size:12px;color:var(--muted)}
+    .eyebrow{color:var(--gold);font-size:11px;font-weight:950;letter-spacing:.13em;text-transform:uppercase}
+    input,select{width:100%;min-height:47px;border:1px solid var(--line);border-radius:14px;background:#0c2c4d;color:var(--text);padding:0 13px;outline:none}
+    input:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(88,215,255,.12)} option{background:#0c2c4d}
+
+    .menu{display:grid;place-items:center}.hero{width:min(760px,100%);padding:clamp(22px,5vw,45px);text-align:center;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:400px;height:400px;border-radius:50%;right:-160px;top:-170px;background:radial-gradient(circle,rgba(88,215,255,.20),transparent 68%)}
+    .hero>*{position:relative;z-index:1}.trophy{font-size:clamp(65px,13vw,115px);line-height:1;filter:drop-shadow(0 15px 25px rgba(0,0,0,.35))}
+    .hero h1{margin:9px 0 4px;font-size:clamp(33px,7vw,68px);line-height:.94;letter-spacing:-.06em}.hero h1 span{color:var(--gold)}
+    .hero p{max-width:58ch;margin:15px auto 22px;color:var(--muted);line-height:1.55}
+    .connection{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.06);font-size:12px;margin-bottom:16px}.led{width:9px;height:9px;border-radius:50%;background:var(--red)}.led.on{background:var(--green);box-shadow:0 0 8px rgba(93,226,147,.65)}
+    .form-grid{width:min(500px,100%);margin:0 auto;display:grid;gap:10px;text-align:left}.form-grid label span{display:block;margin:0 0 5px;color:var(--muted);font-size:12px}
+    .main-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.join-row{display:grid;grid-template-columns:1fr auto;gap:8px}.join-row input{text-transform:uppercase;letter-spacing:.18em;text-align:center;font-weight:900}.invite-row{display:grid;grid-template-columns:1fr auto;gap:8px;margin:14px 0 3px}.invite-row input{font-size:12px;color:var(--muted)}
+    .note{margin-top:17px;color:rgba(255,255,255,.46);font-size:11px}
+
+    .lobby{padding:10px 0 25px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.topbar h2{margin:3px 0 0;font-size:clamp(25px,5vw,38px)}
+    .room-code{padding:12px 17px;text-align:center}.room-code span{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.1em}.room-code b{font-size:28px;letter-spacing:.17em;color:var(--gold)}
+    .lobby-card{padding:18px}.players{display:grid;grid-template-columns:1fr auto 1fr;gap:13px;align-items:stretch}.player-card{padding:18px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.045);text-align:center}.player-card.empty{display:grid;place-items:center;color:var(--muted);border-style:dashed}.pflag{font-size:53px}.player-card h3{margin:5px 0 2px}.ready-pill{display:inline-block;margin-top:9px;padding:5px 9px;border-radius:999px;background:rgba(255,105,120,.13);color:#ffd2d8;font-size:11px;font-weight:900}.ready-pill.on{background:rgba(93,226,147,.14);color:#baffcf}.vs{align-self:center;color:var(--gold);font-size:20px;font-weight:1000}
+    .lobby-controls{margin-top:15px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end}.lobby-controls label span{display:block;margin:0 0 5px;color:var(--muted);font-size:12px}.waiting{text-align:center;margin-top:12px;color:var(--muted);font-size:13px}
+
+    .game{display:grid;align-content:start;gap:9px}.game-head{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:9px;padding:10px 14px}.score-team{min-width:0;display:flex;align-items:center;gap:9px}.score-team.away{justify-content:flex-end;text-align:right}.score-team .flag{font-size:31px}.score-team strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.score-main{text-align:center}.score-main b{display:block;font-size:clamp(28px,6vw,43px)}.score-main span{color:var(--muted);font-size:11px}.dots{display:flex;gap:4px;margin-top:5px;flex-wrap:wrap}.away .dots{justify-content:flex-end}.dot{width:12px;height:12px;border-radius:50%;border:2px solid rgba(255,255,255,.34)}.dot.goal{background:var(--green);border-color:var(--green)}.dot.miss{background:var(--red);border-color:var(--red)}
+    .rolebar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 13px}.role-badge{padding:7px 10px;border-radius:999px;background:rgba(255,211,91,.13);color:var(--gold);font-size:11px;font-weight:950}.ping{font-size:11px;color:var(--muted)}
+    .game-wrap{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#164f31;box-shadow:var(--shadow)}canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;touch-action:none}
+    .game-ui{position:absolute;left:0;right:0;bottom:0;padding:11px;background:linear-gradient(transparent,rgba(2,8,15,.92));display:grid;gap:8px}.game-control-hint{position:absolute;top:12px;right:12px;z-index:8;padding:8px 11px;border:1px solid rgba(255,255,255,.22);border-radius:11px;background:rgba(2,8,15,.78);backdrop-filter:blur(8px);color:#fff;font-size:12px;font-weight:950;letter-spacing:.01em;text-shadow:0 1px 3px #000;pointer-events:none;white-space:nowrap}.game-ui .team-skill-card,.game-ui .curve-panel,.game-ui .height-panel{display:none!important}.prompt{text-align:center;text-shadow:0 2px 5px rgba(0,0,0,.6)}.prompt strong{display:block;font-size:clamp(16px,3vw,22px)}.prompt span{font-size:12px;color:#d3e5f6}.power-track{height:12px;border-radius:999px;background:rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.2);overflow:hidden}.power-fill{height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,#5de293 0 62%,#ffd35b 74%,#ff6978 100%)}
+    .kick-btn{width:min(430px,100%);margin:0 auto;min-height:50px;border:0;border-radius:15px;background:var(--gold);color:#241b00;font-weight:1000;font-size:16px;touch-action:none}.kick-btn.defense{background:var(--cyan);color:#03131f}.kick-btn:disabled{opacity:.65}
+    .toast{position:absolute;top:15%;left:50%;transform:translate(-50%,-12px) scale(.9);padding:10px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(4,16,31,.94);font-size:clamp(25px,6vw,47px);font-weight:1000;opacity:0;transition:.18s;pointer-events:none;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0) scale(1)}
+
+    .modal-layer{position:fixed;inset:0;z-index:100;background:rgba(1,6,12,.84);display:grid;place-items:center;padding:18px}.modal{width:min(520px,100%);padding:25px;text-align:center}.modal h2{font-size:clamp(29px,7vw,47px);margin:8px 0}.modal p{color:var(--muted);line-height:1.5}.result-flags{display:flex;align-items:center;justify-content:center;gap:17px;font-size:47px}.result-flags b{font-size:30px;color:var(--gold)}.modal-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+    .error-box{position:fixed;left:50%;top:18px;z-index:200;transform:translateX(-50%);padding:10px 15px;border:1px solid rgba(255,105,120,.45);background:rgba(68,13,25,.96);border-radius:13px;color:#ffdce0;opacity:0;pointer-events:none;transition:.2s;max-width:min(92vw,560px);text-align:center}.error-box.show{opacity:1}
+
+    .account-strip{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.045);text-align:left}
+    .account-strip span{display:block;color:var(--muted);font-size:11px}.account-strip strong{font-size:17px;color:var(--gold)}.account-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.modal-close{position:absolute;right:14px;top:14px;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:rgba(255,255,255,.08);color:var(--text);font-size:20px}.account-modal{position:relative}
+    .server-section{padding:14px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.035)}
+    .section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.section-title strong{font-size:14px}.section-title span{font-size:11px;color:var(--muted)}
+    .server-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .server-card{min-height:70px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.045);color:var(--text);padding:10px;text-align:left}
+    .server-card.active{border-color:var(--gold);box-shadow:0 0 0 2px rgba(255,211,91,.12);background:rgba(255,211,91,.08)}
+    .server-card b,.server-card span{display:block}.server-card span{margin-top:3px;color:var(--muted);font-size:11px}.server-card em{display:block;margin-top:5px;color:var(--cyan);font-size:11px;font-style:normal}
+    .social-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .social-panel{min-width:0;padding:13px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.035)}
+    .social-panel h3{margin:0 0 9px;font-size:14px}.social-list{display:grid;gap:7px;max-height:190px;overflow:auto}
+    .social-item{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 9px;border-radius:12px;background:rgba(255,255,255,.055);text-align:left}
+    .social-item strong{display:block;font-size:13px}.social-item span{display:block;color:var(--muted);font-size:10px}
+    .mini-actions{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}.mini-btn{min-height:31px;border:1px solid var(--line);border-radius:9px;padding:0 9px;background:rgba(255,255,255,.08);color:var(--text);font-size:10px;font-weight:900}.mini-btn.accept{background:var(--green);color:#062415;border:0}.mini-btn.play{background:var(--gold);color:#241b00;border:0}.mini-btn.reject{color:#ffd9de}
+    .friend-add{display:grid;grid-template-columns:1fr auto;gap:7px;margin-bottom:9px}.friend-add input{min-height:39px}.friend-add button{min-height:39px}
+    .empty-social{color:var(--muted);font-size:11px;padding:8px;text-align:center}
+    .account-modal label{text-align:left;display:block}.account-modal label span{display:block;margin-bottom:5px;color:var(--muted);font-size:12px}
+    .account-modal .rules{font-size:11px;color:var(--muted);line-height:1.5}
+    .auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0}.auth-tab{min-height:40px;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.06);color:var(--text);font-weight:900}.auth-tab.active{background:var(--cyan);color:#031420;border-color:transparent}
+    .account-modal input{user-select:text;-webkit-user-select:text}.auth-error{color:#ffd2d8!important}.auth-ok{color:#baffcf!important}
+    .server-warning{padding:8px 10px;border-radius:11px;background:rgba(255,211,91,.09);color:#ffe9a6;font-size:10px;line-height:1.4}
+
+
+    .team-skill-card{padding:12px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.04);text-align:left}
+    .skill-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}
+    .skill-head strong{font-size:14px}.skill-overall{display:inline-grid;place-items:center;min-width:48px;height:34px;padding:0 9px;border-radius:11px;background:var(--gold);color:#251b00;font-weight:1000}
+    .skill-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+    .skill-item{min-width:0}.skill-item span{display:block;color:var(--muted);font-size:9px;margin-bottom:4px}.skill-item b{font-size:11px}
+    .skill-track{height:6px;border-radius:999px;background:rgba(255,255,255,.11);overflow:hidden;margin-top:4px}.skill-track i{display:block;height:100%;background:var(--cyan);border-radius:inherit}
+    .curve-panel{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}
+    .curve-btn{min-height:42px;min-width:58px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.08);color:var(--text);font-weight:1000;font-size:17px}
+    .curve-meter{position:relative;height:42px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.055);overflow:hidden}
+    .curve-meter::before{content:"";position:absolute;left:50%;top:7px;bottom:7px;width:2px;background:rgba(255,255,255,.35)}
+    .curve-dot{position:absolute;top:50%;left:50%;width:18px;height:18px;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%);transition:left .08s linear;box-shadow:0 0 14px rgba(255,211,91,.35)}
+    .curve-label{position:absolute;inset:0;display:grid;place-items:center;font-size:10px;font-weight:900;pointer-events:none;text-shadow:0 1px 2px #000}
+    .height-panel{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}
+    .height-btn{min-height:42px;min-width:58px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.08);color:var(--text);font-weight:1000;font-size:13px}
+    .height-meter{position:relative;height:42px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.055);overflow:hidden}
+    .height-fill{position:absolute;left:0;top:0;bottom:0;width:55%;background:linear-gradient(90deg,rgba(93,226,147,.30),rgba(88,215,255,.42));transition:width .08s linear}
+    .height-label{position:absolute;inset:0;display:grid;place-items:center;font-size:10px;font-weight:900;pointer-events:none;text-shadow:0 1px 2px #000}
+
+    @media(max-width:650px){body{padding-left:6px;padding-right:6px}.main-actions{grid-template-columns:1fr}.players{grid-template-columns:1fr}.vs{display:none}.lobby-controls{grid-template-columns:1fr}.game-head{padding:8px}.score-team{display:block}.score-team.away{display:block}.score-team strong{font-size:12px}.score-team .flag{font-size:26px}.dots{max-width:92px}.away .dots{margin-left:auto}.game-wrap canvas{aspect-ratio:10/12}.game-ui{padding:8px}.game-control-hint{top:8px;right:8px;padding:6px 8px;font-size:10px}.topbar{align-items:flex-start}.room-code b{font-size:23px}.server-grid,.social-grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+<div id="errorBox" class="error-box"></div>
+<div class="app">
+  <section id="menuScreen" class="screen menu">
+    <div class="hero glass">
+      <div class="eyebrow">Penalty World Cup 2026 · Gerçek Online</div>
+      <div class="trophy">🏆</div>
+      <h1>PENALTY<br><span>ONLINE MULTIPLAYER</span></h1>
+      <p>Bölgeni seç, kullanıcı adınla arkadaş ekle ve arkadaşını tek tuşla maça davet et. Oda kodu arka planda otomatik yönetilir.</p>
+      <div class="connection"><span id="connectionLed" class="led"></span><span id="connectionText">Sunucu seçiliyor…</span></div>
+      <div class="form-grid">
+        <div class="account-strip">
+          <div><span>Oyuncu hesabı</span><strong id="accountName">Giriş yapılmadı</strong></div>
+          <div class="account-actions">
+            <button id="loginOpenBtn" class="btn" type="button">Giriş Yap</button>
+            <button id="registerOpenBtn" class="btn cyan" type="button">Kayıt Ol</button>
+            <button id="refreshSocialBtn" class="btn hidden" type="button">Yenile</button>
+            <button id="logoutBtn" class="btn danger hidden" type="button">Çıkış</button>
+          </div>
+        </div>
+
+        <div class="server-section">
+          <div class="section-title"><strong>1. Oyun sunucunu seç</strong><span id="recommendedServerText">Ping ölçülüyor…</span></div>
+          <div id="serverGrid" class="server-grid"></div>
+          <button id="pingServersBtn" class="btn block" style="margin-top:8px" type="button">SUNUCULARI TEST ET</button>
+        </div>
+
+        <label><span>Takım</span><select id="teamSelect"></select></label>
+        <div id="menuSkillCard" class="team-skill-card"></div>
+        <input id="nameInput" class="hidden" maxlength="18" value="Oyuncu" />
+
+        <div class="social-grid">
+          <div class="social-panel">
+            <h3>Arkadaş ekle</h3>
+            <div class="friend-add">
+              <input id="friendUsernameInput" maxlength="18" placeholder="Kullanıcı adı" autocomplete="off" />
+              <button id="addFriendBtn" class="btn cyan" type="button">Ekle</button>
+            </div>
+            <div id="friendRequestsList" class="social-list"></div>
+          </div>
+          <div class="social-panel">
+            <h3>Arkadaşlarım</h3>
+            <div id="friendsList" class="social-list"></div>
+          </div>
+        </div>
+
+        <div class="social-panel">
+          <h3>Gelen maç davetleri</h3>
+          <div id="matchInvitesList" class="social-list"></div>
+        </div>
+
+        <div class="main-actions">
+          <button id="createBtn" class="btn primary big" type="button">HIZLI ODA KUR</button>
+          <button id="showJoinBtn" class="btn cyan big" type="button">KODLA KATIL</button>
+        </div>
+        <div id="joinRow" class="join-row hidden">
+          <input id="roomCodeInput" maxlength="6" placeholder="ODA KODU" autocapitalize="characters" />
+          <button id="joinBtn" class="btn cyan" type="button">Katıl</button>
+        </div>
+        <button id="mainMenuBtn" class="btn block" type="button">← ANA MENÜ</button>
+      </div>
+      <div class="note">Tek resmi site bağlantısı üzerinden oynarsın. Seçtiğin Avrupa, Asya veya Amerika oyun sunucusuna bağlantı arka planda kurulur.</div>
+    </div>
+  </section>
+
+  <section id="lobbyScreen" class="screen lobby hidden">
+    <div class="topbar">
+      <div><div class="eyebrow">Maç Lobisi</div><h2>Oyuncular hazırlanıyor</h2></div>
+      <div class="room-code glass"><span>Oda Kodu</span><b id="roomCodeText">----</b></div>
+    </div>
+    <div class="lobby-card glass">
+      <div id="playersGrid" class="players"></div>
+      <div class="invite-row"><input id="inviteLink" readonly aria-label="Davet bağlantısı" /><button id="copyInviteBtn" class="btn cyan" type="button">Bağlantıyı Kopyala</button></div>
+      <div class="lobby-controls">
+        <label><span>Takımını değiştir</span><select id="lobbyTeamSelect"></select></label>
+        <button id="readyBtn" class="btn primary big" type="button">HAZIRIM</button>
+      </div>
+      <div id="lobbySkillCard" class="team-skill-card" style="margin-top:10px"></div>
+      <div id="waitingText" class="waiting">İkinci oyuncu bekleniyor…</div>
+      <button id="leaveLobbyBtn" class="btn danger block" style="margin-top:12px" type="button">Odadan Ayrıl</button>
+    </div>
+  </section>
+
+  <section id="gameScreen" class="screen game hidden">
+    <div class="rolebar glass"><span id="roleBadge" class="role-badge">Sıra belirleniyor</span><span id="pingText" class="ping">Online bağlantı</span></div>
+    <div class="game-head glass">
+      <div id="homeInfo" class="score-team"></div>
+      <div class="score-main"><b id="scoreText">0 - 0</b><span>İlk 5 · Eşitlikte ani ölüm</span></div>
+      <div id="awayInfo" class="score-team away"></div>
+    </div>
+    <div class="game-wrap">
+      <canvas id="gameCanvas" width="1000" height="600" aria-label="Online penaltı sahası"></canvas>
+      <div id="toast" class="toast">GOL!</div>
+      <div id="onlineControlHint" class="game-control-hint">A/D nişan · W/S yükseklik · ←/→ falso</div>
+      <div class="game-ui">
+        <div id="gamePrompt" class="prompt"><strong>Rakip bekleniyor</strong><span>Maç birazdan başlayacak.</span></div>
+        <div id="gameSkillCard" class="team-skill-card hidden" aria-hidden="true"></div>
+        <div id="curvePanel" class="curve-panel hidden" aria-hidden="true">
+          <button id="curveLeftBtn" class="curve-btn" type="button" aria-label="Sola falso">↶</button>
+          <div class="curve-meter"><div id="curveDot" class="curve-dot"></div><div id="curveLabel" class="curve-label">DÜZ</div></div>
+          <button id="curveRightBtn" class="curve-btn" type="button" aria-label="Sağa falso">↷</button>
+        </div>
+        <div id="heightPanel" class="height-panel hidden" aria-hidden="true">
+          <button id="heightDownBtn" class="height-btn" type="button" aria-label="Şut yüksekliğini azalt">S · ALÇALT</button>
+          <div class="height-meter"><div id="heightFill" class="height-fill"></div><div id="heightLabel" class="height-label">YÜKSEKLİK %55</div></div>
+          <button id="heightUpBtn" class="height-btn" type="button" aria-label="Şut yüksekliğini artır">W · YÜKSELT</button>
+        </div>
+        <div id="powerTrack" class="power-track hidden"><div id="powerFill" class="power-fill"></div></div>
+        <button id="kickBtn" class="kick-btn" type="button" disabled>BEKLE</button>
+      </div>
+    </div>
+    <button id="leaveGameBtn" class="btn danger" type="button">Maçtan Ayrıl</button>
+  </section>
+</div>
+
+
+<div id="accountModal" class="modal-layer hidden">
+  <div class="modal glass account-modal">
+    <button id="authCloseBtn" class="modal-close" type="button" aria-label="Hesap penceresini kapat">×</button>
+    <div class="eyebrow">Oyuncu Hesabı</div>
+    <h2 id="authTitle">Giriş Yap</h2>
+    <p id="authDescription">Kullanıcı adın ve şifrenle hesabına giriş yap.</p>
+    <div class="auth-tabs">
+      <button id="loginTabBtn" class="auth-tab active" type="button">Giriş Yap</button>
+      <button id="registerTabBtn" class="auth-tab" type="button">Kayıt Ol</button>
+    </div>
+    <label><span>Kullanıcı adı</span><input id="accountUsernameInput" maxlength="18" placeholder="Örn. Arman10" autocomplete="username" /></label>
+    <label style="margin-top:9px"><span>Şifre</span><input id="accountPasswordInput" type="password" maxlength="72" placeholder="En az 8 karakter" autocomplete="current-password" /></label>
+    <button id="authSubmitBtn" class="btn primary block big" style="margin-top:12px" type="button">GİRİŞ YAP</button>
+    <div id="authStatus" class="rules" style="margin-top:12px">Hesap sunucusu kontrol ediliyor…</div>
+  </div>
+</div>
+
+<div id="resultModal" class="modal-layer hidden">
+  <div class="modal glass">
+    <div class="eyebrow">Maç Sonu</div>
+    <h2 id="resultTitle">Kazandın!</h2>
+    <div id="resultFlags" class="result-flags"></div>
+    <p id="resultText"></p>
+    <div class="modal-actions">
+      <button id="rematchBtn" class="btn primary" type="button">Rövanş İste</button>
+      <button id="exitRoomBtn" class="btn danger" type="button">Odadan Ayrıl</button>
+    </div>
+    <div id="rematchText" class="small" style="margin-top:12px"></div>
+  </div>
+</div>
+
+<script src="app-config.js?v=8.0.0"></script>
+<script src="team-skills.js?v=8.0.0"></script>
+<script src="online-client.js?v=8.0.0"></script>
+</body>
+</html>

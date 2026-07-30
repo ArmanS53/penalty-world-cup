@@ -1,0 +1,12 @@
+{
+  "appId": "com.armansivri.penaltygame",
+  "appName": "Penalty Nations Test",
+  "webDir": "public",
+  "server": {
+    "hostname": "localhost",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

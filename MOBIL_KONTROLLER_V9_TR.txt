@@ -1,0 +1,22 @@
+PENALTY WORLD CUP 2026 V9 — MOBİL KAYDIRMA KONTROLLERİ
+
+Yalnızca dokunmatik ve coarse-pointer özellikli telefon/tabletlerde etkinleşir:
+
+- Kaleye dokun: nişan noktasını belirler.
+- Parmağı yukarı kaydır: şut yüksekliğini artırır.
+- Parmağı aşağı kaydır: şut yüksekliğini azaltır.
+- Parmağı sağa kaydır: sağa falso verir.
+- Parmağı sola kaydır: sola falso verir.
+- Çapraz kaydırma: yükseklik ve falsoyu aynı anda ayarlar.
+- Şut düğmesine basılı tut: güç.
+- Şut düğmesini bırak: vurur.
+- Kaleciyken parmağı sürükle: eldivenleri hareket ettirir.
+
+Bilgisayarda kontroller değişmemiştir:
+- A/D veya fare: nişan
+- W/S: yükseklik
+- Sol/Sağ ok: falso
+- Space: şut gücü
+
+Mobilde görünür Alçalt/Yükselt veya falso düğmeleri bulunmaz.
+Sağ üst kontrol açıklaması cihaz türüne göre otomatik değişir.

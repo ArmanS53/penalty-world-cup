@@ -1,0 +1,54 @@
+PENALTY WORLD CUP 2026 V5 — TEST RAPORU
+
+Çalıştırılan komut:
+npm test
+
+Başarılı kontroller:
+
+1. Node.js sözdizimi
+   - server.js
+   - account-server.js
+   - account-store.js
+   - main.js
+   - public/online-client.js
+   - team-skills.js
+
+2. Tek-site sözleşmesi
+   - app-config.js ve team-skills.js doğru sırada yükleniyor.
+   - Davet linki ana site üzerinden oluşturuluyor.
+   - Avrupa, Asya ve Amerika bölgeleri korunuyor.
+   - Blueprint ikinci ücretsiz veritabanı oluşturmuyor.
+
+3. Online kullanıcı arayüzü
+   - Giriş ve kayıt
+   - Oda kurma ve katılma
+   - Takım yetenek kartları
+   - Falso kontrol paneli
+
+4. Offline oyun sözleşmesi
+   - Takım rating dosyası yükleniyor.
+   - Falso düğmeleri ve kavisli nişan oku mevcut.
+   - Offline şut animasyonu falsoyu uyguluyor.
+   - Turnuva güçleri yeni genel ratinglere bağlı.
+
+5. Takım yetenek verisi
+   - 48 takım mevcut.
+   - Her takımda altı rating bulunuyor.
+   - Rating aralıkları ve denge karşılaştırmaları geçiyor.
+
+6. Hesap entegrasyonu
+   - İki kullanıcı oluşturma
+   - Şifreyle giriş
+   - Arkadaşlık isteği ve kabulü
+   - Maç daveti ve kabulü
+
+7. Online oyun entegrasyonu
+   - WebSocket bağlantısı
+   - Oda oluşturma ve katılma
+   - Hazır olma
+   - Falso değerinin sunucuya iletilmesi
+   - Sunucu tarafından takım ratinginin uygulanması
+   - Kavisli şut ve şut sonucu
+
+Canlı Render testi; servislerin Live olması, gerçek servis URL'leri ve doğru
+DATABASE_URL değerinin girilmesine bağlıdır.

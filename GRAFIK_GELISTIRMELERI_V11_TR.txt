@@ -1,0 +1,25 @@
+PENALTY WORLD CUP 2026 V11 — GERÇEKÇİ TARAYICI GRAFİKLERİ
+
+Bu sürüm Plan A yaklaşımıyla mevcut oyun motorunu korur ve Canvas grafiklerini baştan geliştirir.
+
+Yapılan değişiklikler:
+- Statik önbellek kullanan ayrıntılı gece stadyumu
+- Tribün katları, seyirciler, projektör ışıkları ve reklam panoları
+- Perspektifli ve şeritli gerçekçi çim saha
+- Derinlik hissi veren kale, kale direkleri ve perspektifli ağ
+- Kukla yerine eklemli ve gölgeli insan kaleci
+- Şut ekranında arkadan görünen gerçekçi futbolcu
+- Kaleci ekranında koşu ve vuruş pozlu futbolcu
+- Daha gerçekçi birinci şahıs kaleci kolları ve eldivenleri
+- Küresel ışık, panel dikişleri, gölge ve dönme efekti olan futbol topu
+- Sahne kenarlarında kamera/vinyet efekti
+- Offline ve online modda aynı görsel motor
+- Stadyum arka planı sadece boyut değiştiğinde yeniden çizilir; her karede gereksiz yük oluşturmaz
+
+Tarayıcıda test:
+1. START_LOCAL_MAC.command dosyasını aç veya Terminalde npm start çalıştır.
+2. http://localhost:3000 adresine gir.
+3. Offline turnuva başlat ve MAÇA ÇIK seç.
+4. Hem şut hem kaleci ekranlarını kontrol et.
+
+Kontroller ve oyun fiziği değiştirilmemiştir.

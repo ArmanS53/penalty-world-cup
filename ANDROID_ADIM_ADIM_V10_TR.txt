@@ -1,0 +1,36 @@
+PENALTY WORLD CUP 2026 — ANDROID BAŞLANGIÇ V10
+
+BU PAKET NE YAPAR?
+- Mevcut HTML/CSS/JavaScript oyununu Capacitor 8 ile Android uygulamasına dönüştürür.
+- Android proje klasörünü otomatik oluşturur.
+- Oyun dosyalarını Android projesine kopyalar.
+- İlk test sürümünü dikey ekrana kilitler.
+- Android Studio'da doğru proje klasörünü otomatik açar.
+
+İLK KURULUM
+1. ZIP dosyasını İndirilenler klasöründen çıkar.
+2. Oluşan klasörü tercihen Masaüstüne taşı.
+3. Android Studio başlangıç ekranını açık bırakabilir veya kapatabilirsin.
+4. ANDROID_KURULUM_MAC.command dosyasına sağ tıkla.
+5. Aç > Aç seç.
+6. Terminalde npm paketlerinin ve Android projesinin kurulmasını bekle.
+7. Android Studio otomatik açılacak.
+8. Android Studio alt bölümünde Gradle Sync tamamlanana kadar bekle.
+9. Henüz New Project seçme; script mevcut projeyi açar.
+
+SONRAKİ DEĞİŞİKLİKLER
+Oyun dosyaları değiştiğinde Android projesini yeniden oluşturmana gerek yok:
+- ANDROID_GUNCELLE_MAC.command çalıştır.
+- Bu işlem public klasöründeki yeni dosyaları Android uygulamasına aktarır.
+
+TEST PAKET KİMLİĞİ
+com.armansivri.penaltygame
+
+TEST UYGULAMA ADI
+Penalty Nations Test
+
+ÖNEMLİ
+- Bu isim ve paket kimliği test içindir.
+- Google Play'e göndermeden önce son oyun adı ve kalıcı paket kimliği kesinleştirilecek.
+- Android online WebView origin'i https://localhost olduğu için render.yaml dosyasına izin eklenmiştir.
+- Online mobil testi yapmadan önce bu render.yaml değişikliğinin canlı Render servislerine uygulanması gerekir.
